@@ -1,0 +1,68 @@
+{
+  "harvests": [
+    {
+      "id": "1",
+      "productName": "Organic Carrots",
+      "farmName": "Green Valley Farm",
+      "marketName": "Sunday Farmer's Market",
+      "description": "Freshly harvested organic carrots.",
+      "category": "Vegetables",
+      "status": "Confirmed",
+      "price": 16.50,
+      "stallNumber": "V-12",
+      "pickupDate": "Sunday, 16 June",
+      "pickupTime": "10:00 AM - 12:00 PM",
+      "latitude": -27.470030,
+      "longitude": 153.021072,
+      "contactEmail": "contact@greenvalley.com"
+    },
+    {
+      "id": "2",
+      "productName": "Apples",
+      "farmName": "Apple Orchard",
+      "marketName": "Central Market",
+      "description": "Sweet and crunchy apples.",
+      "category": "Fruits",
+      "status": "Pending",
+      "price": 36.00,
+      "stallNumber": "F-05",
+      "pickupDate": "Saturday, 22 June",
+      "pickupTime": "11:30 AM - 1:00 PM",
+      "latitude": -27.469000,
+      "longitude": 153.023000,
+      "contactEmail": "sales@appleorchard.com"
+    },
+    {
+      "id": "3",
+      "productName": "Free Range Eggs",
+      "farmName": "Happy Hens",
+      "marketName": "Riverside Market",
+      "description": "Dozen large free-range eggs.",
+      "category": "Eggs",
+      "status": "Confirmed",
+      "price": 19.50,
+      "stallNumber": "E-01",
+      "pickupDate": "Friday, 28 June",
+      "pickupTime": "9:00 AM - 11:00 AM",
+      "latitude": -27.471000,
+      "longitude": 153.020000,
+      "contactEmail": "hello@happyhens.com"
+    },
+    {
+      "id": "4",
+      "productName": "Fresh Strawberries",
+      "farmName": "Red Hill Farm",
+      "marketName": "South Bank Produce Market",
+      "description": "Fresh local strawberries.",
+      "category": "Fruits",
+      "status": "Confirmed",
+      "price": 24.00,
+      "stallNumber": "F-09",
+      "pickupDate": "Saturday, 29 June",
+      "pickupTime": "8:30 AM - 10:30 AM",
+      "latitude": -27.478700,
+      "longitude": 153.022900,
+      "contactEmail": "orders@redhillfarm.com"
+    }
+  ]
+}
